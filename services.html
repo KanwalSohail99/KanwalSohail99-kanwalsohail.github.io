@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kanwal Sohail — Biochemist · Writer · Full-Stack · AI</title>
+  <meta name="description" content="Kanwal Sohail — Biochemist, lab scientist, writer, SEO expert, voiceover artist, and full-stack developer learning agentic AI and Web3." />
+  <link rel="icon" href="/favicon.ico" />
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    body { font-family: "Inter", sans-serif; }
+    @keyframes slideDown { from {opacity:0;transform:translateY(-10px);} to {opacity:1;transform:translateY(0);} }
+    .animate-slideDown { animation: slideDown 0.25s ease-out; }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+  <!-- HEADER -->
+  <header class="bg-white/70 backdrop-blur-md sticky top-0 z-50 border-b">
+    <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-sky-400 to-indigo-600 flex items-center justify-center text-white font-semibold">KS</div>
+        <div>
+          <div class="text-sm font-semibold">Kanwal Sohail</div>
+          <div class="text-xs text-slate-500">Biochemist · Creator · Developer</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex gap-6 items-center text-sm font-medium">
+        <a href="index.html" class="hover:text-sky-500">Home</a>
+        <a href="about.html" class="hover:text-sky-500">About</a>
+        <a href="portfolio.html" class="hover:text-sky-500">Portfolio</a>
+        <a href="services.html" class="hover:text-sky-500">Services</a>
+        <a href="contact.html" class="text-white bg-sky-500 px-3 py-2 rounded">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="menuBtn" class="md:hidden p-2 rounded hover:bg-slate-100">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-slate-800" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- MOBILE MENU -->
+    <nav id="mobileMenu" class="hidden md:hidden absolute top-16 left-0 w-full bg-white border-t shadow-lg animate-slideDown">
+      <ul class="flex flex-col text-center text-slate-800 text-sm font-medium">
+        <li><a href="index.html" class="block py-3 border-b hover:bg-sky-50">Home</a></li>
+        <li><a href="about.html" class="block py-3 border-b hover:bg-sky-50">About</a></li>
+        <li><a href="portfolio.html" class="block py-3 border-b hover:bg-sky-50">Portfolio</a></li>
+        <li><a href="services.html" class="block py-3 border-b hover:bg-sky-50">Services</a></li>
+        <li><a href="contact.html" class="block py-3 hover:bg-sky-50 text-sky-600 font-semibold">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-6 py-12">
+    <h1 class="text-3xl font-bold">Services</h1>
+    <p class="mt-2 text-slate-600">I offer the following professional services — contact me for rates and availability.</p>
+
+    <div class="mt-6 grid md:grid-cols-2 gap-6">
+      <div class="p-5 bg-white rounded border">
+        <h3 class="font-semibold">Lab consulting</h3>
+        <p class="text-sm text-slate-700 mt-2">Advice on QA, sample handling, and basic SOPs for small labs.</p>
+      </div>
+
+      <div class="p-5 bg-white rounded border">
+        <h3 class="font-semibold">Content writing & SEO</h3>
+        <p class="text-sm text-slate-700 mt-2">Longform articles, SEO optimised blog posts, and technical writing.</p>
+      </div>
+
+      <div class="p-5 bg-white rounded border">
+        <h3 class="font-semibold">Script & voiceover</h3>
+        <p class="text-sm text-slate-700 mt-2">YouTube scripts, narration scripts, and professional voiceover samples.</p>
+      </div>
+
+      <div class="p-5 bg-white rounded border">
+        <h3 class="font-semibold">AI chatbot & web dev</h3>
+        <p class="text-sm text-slate-700 mt-2">Chatbot setup, small websites, frontend & backend development, prototype demos.</p>
+      </div>
+    </div>
+
+    <div class="mt-8">
+      <a href="contact.html" class="bg-sky-500 text-white px-4 py-2 rounded">Get in touch</a>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t bg-white/60 backdrop-blur">
+    <div class="max-w-5xl mx-auto px-6 py-6 flex flex-col md:flex-row justify-between items-center">
+      <div class="text-sm text-slate-600 mb-3 md:mb-0">
+        © <span id="year"></span> Kanwal Sohail — All rights reserved
+      </div>
+      <div class="flex gap-5 text-slate-600">
+        <a href="https://web.facebook.com/BloggerKanwalQureshi/" target="_blank" aria-label="Facebook" class="hover:text-sky-500"><i data-lucide="facebook"></i></a>
+        <a href="https://www.instagram.com/iamqureshi99/" target="_blank" aria-label="Instagram" class="hover:text-sky-500"><i data-lucide="instagram"></i></a>
+        <a href="https://x.com/home" target="_blank" aria-label="X" class="hover:text-sky-500"><i data-lucide="twitter"></i></a>
+        <a href="https://github.com/KanwalSohail99" target="_blank" aria-label="GitHub" class="hover:text-sky-500"><i data-lucide="github"></i></a>
+        <a href="https://www.linkedin.com/in/kanwalsohail99/" target="_blank" aria-label="LinkedIn" class="hover:text-sky-500"><i data-lucide="linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS (Run after HTML loads) -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById('year').textContent = new Date().getFullYear();
+      lucide.createIcons();
+
+      const menuBtn = document.getElementById('menuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('#mobileMenu a').forEach(link => {
+          link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        document.addEventListener('click', e => {
+          if (!menuBtn.contains(e.target) && !mobileMenu.contains(e.target)) {
+            mobileMenu.classList.add('hidden');
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
